@@ -166,7 +166,7 @@ The info file has the document information under `Document`, the page count, and
     Keywords: ,
     ModificationDate: DateTime_2,
     Subject: ,
-    Title: 
+    Title:
   },
   PageCount: 2,
   Pages: [
