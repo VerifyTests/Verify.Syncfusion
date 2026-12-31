@@ -183,20 +183,23 @@ The info file has the document information under `Document`, the page count, and
  And more text. And more text. 
  And more text. And more text. And more text. And more text. And more 
  text. And more text. And more text. Even more. Continued on page 2 ...
-Created with a trial version of Syncfusion PDF library or
-registered the wrong key in your application. Click
+No valid Syncfusion® license key has been registered for this
 
-here
+application. To remove this license validation message
 
-to
+permanently, register a valid Syncfusion® license key. To
 
-obtain
+claim and register a license key,
 
-the
+click here
 
-valid
+. Refer to the
 
-key.
+help
+
+topic
+
+for more information.
 
 Created with a trial version of Syncfusion PDF library.
 
@@ -211,21 +214,25 @@ Created with a trial version of Syncfusion PDF library.
  text. Oh, how boring typing this stuff. But not as boring as watching 
  paint dry. And more text. And more text. And more text. And more text. 
  Boring.  More, a little more text. The end, and just as well. 
-Created with a trial version of Syncfusion PDF
-library or registered the wrong key in your
-application. Click
+No valid Syncfusion® license key has been
 
-here
+registered for this application. To remove this
 
-to
+license validation message permanently, register a
 
-obtain
+valid Syncfusion® license key. To claim and
 
-the
+register a license key,
 
-valid
+click here
 
-key.
+. Refer to the
+
+help
+
+topic
+
+for more information.
 
 Created with a trial version of Syncfusion PDF library.
 
@@ -234,7 +241,7 @@ Created with a trial version of Syncfusion PDF library.
   ]
 }
 ```
-<sup><a href='/src/Tests/Samples.VerifyPdf.verified.txt#L1-L76' title='Snippet source file'>snippet source</a> | <a href='#snippet-Samples.VerifyPdf.verified.txt' title='Start of snippet'>anchor</a></sup>
+<sup><a href='/src/Tests/Samples.VerifyPdf.verified.txt#L1-L83' title='Snippet source file'>snippet source</a> | <a href='#snippet-Samples.VerifyPdf.verified.txt' title='Start of snippet'>anchor</a></sup>
 <!-- endSnippet -->
 
 [Samples.VerifyPdf#page_0001.verified.png](src/Tests/Samples.VerifyPdf%23page_0001.verified.png):
@@ -306,7 +313,7 @@ public Task VerifyExcelStream()
 <!-- snippet: Samples.VerifyExcel#Sheet1.verified.csv -->
 <a id='snippet-Samples.VerifyExcel#Sheet1.verified.csv'></a>
 ```csv
-Created with a trial version of Syncfusion Excel library or registered the wrong key in your application. Go to www.syncfusion.com/account/claim-license-key to obtain the valid key.
+"No valid Syncfusion® license key has been registered for this application. To remove this license validation message permanently, register a valid Syncfusion® license key. To claim and register a license key, click here (www.syncfusion.com/account/claim-license-key). Refer to the help topic (help.syncfusion.com/common/essential-studio/licensing/licensing-errors) for more information."
 0, First Name, Last Name, Gender, Country, Age, Id, Formula, , , , , , , , , , , , , , , , 
 1, Dulce, Abril, Female, United States, 32, 1562, 1563, , , , , , , , , , , , , , , , 
 2, Mara, Hashimoto, Female, Great Britain, 25, 1582, 1584, , , , , , , , , , , , , , , , 
@@ -353,7 +360,7 @@ Created with a trial version of Syncfusion Excel library or registered the wrong
 7, Etta, Hurn, Female, Great Britain, 56, 3598, 3605, , , , , , , , , , , , , , , , 
 8, Earlean, Melgar, Female, United States, 27, 2456, 2464, , , , , , , , , , , , , , , , 
 9, Vincenza, Weiland, Female, United States, 40, 6548, 6557, , , , , , , , , , , , , , , , 
-Created with a trial version of Syncfusion Excel library or registered the wrong key in your application. Go to www.syncfusion.com/account/claim-license-key to obtain the valid key.
+"No valid Syncfusion® license key has been registered for this application. To remove this license validation message permanently, register a valid Syncfusion® license key. To claim and register a license key, click here (www.syncfusion.com/account/claim-license-key). Refer to the help topic (help.syncfusion.com/common/essential-studio/licensing/licensing-errors) for more information."
 ```
 <sup><a href='/src/Tests/Samples.VerifyExcel%23Sheet1.verified.csv#L1-L48' title='Snippet source file'>snippet source</a> | <a href='#snippet-Samples.VerifyExcel#Sheet1.verified.csv' title='Start of snippet'>anchor</a></sup>
 <!-- endSnippet -->
@@ -416,8 +423,9 @@ The info file has the document properties under `Document`, the page count, and 
       Number: 1,
       Text:
 Created with a trial version of Syncfusion Word library
-Created with a trial version of Syncfusion Word library or registered the wrong key in your 
-application. Click here to obtain the valid key.
+No valid Syncfusion® license key has been registered for this application. To remove this license 
+validation message permanently, register a valid Syncfusion® license key. To claim and register a
+license key, click here. Refer to the help topic for more information.
 Lorem ipsum
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
 Nunc ac faucibus odio.
@@ -439,10 +447,10 @@ sagittis.
 Morbi viverra semper lorem nec molestie.
 Maecenas tincidunt est efficitur ligula euismod, sit amet ornare est vulputate.
 
-Created with a trial version of Syncfusion Word library or registered the wrong key in your 
-
-Created with a trial version of Syncfusion PDF library or registered the wrong key
-in your application. Clickhereto obtain the valid key.
+No valid Syncfusion® license key has been registered for this application. To
+remove this license validation message permanently, register a valid Syncfusion®
+license key. To claim and register a license key,click here. Refer to thehelp topic
+for more information.
 
 Created with a trial version of Syncfusion PDF library.
 
@@ -452,10 +460,14 @@ Created with a trial version of Syncfusion PDF library.
       Number: 2,
       Text:
 Created with a trial version of Syncfusion Word library
-application. Click here to obtain the valid key.
+No valid Syncfusion® license key has been registered for this application. To remove this license 
+validation message permanently, register a valid Syncfusion® license key. To claim and register a
+license key, click here. Refer to the help topic for more information.
 
-Created with a trial version of Syncfusion PDF library or registered the wrong key
-in your application. Clickhereto obtain the valid key.
+No valid Syncfusion® license key has been registered for this application. To
+remove this license validation message permanently, register a valid Syncfusion®
+license key. To claim and register a license key,click here. Refer to thehelp topic
+for more information.
 
 Created with a trial version of Syncfusion PDF library.
 
@@ -464,7 +476,7 @@ Created with a trial version of Syncfusion PDF library.
   ]
 }
 ```
-<sup><a href='/src/Tests/Samples.VerifyWord.verified.txt#L1-L64' title='Snippet source file'>snippet source</a> | <a href='#snippet-Samples.VerifyWord.verified.txt' title='Start of snippet'>anchor</a></sup>
+<sup><a href='/src/Tests/Samples.VerifyWord.verified.txt#L1-L69' title='Snippet source file'>snippet source</a> | <a href='#snippet-Samples.VerifyWord.verified.txt' title='Start of snippet'>anchor</a></sup>
 <!-- endSnippet -->
 
 The pages of a docx are counted by rendering them, so `PageCount` is in the info file only when the pages are rendered: it is absent under `ExcludeDerivedTargets("png")`.
