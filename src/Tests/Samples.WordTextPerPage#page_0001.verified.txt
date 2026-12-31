@@ -19,8 +19,10 @@ sagittis.
 Morbi viverra semper lorem nec molestie.
 Maecenas tincidunt est efficitur ligula euismod, sit amet ornare est vulputate.
 
-Created with a trial version of Syncfusion PDF library or registered the wrong key
-in your application. Clickhereto obtain the valid key.
+No valid Syncfusion® license key has been registered for this application. To
+remove this license validation message permanently, register a valid Syncfusion®
+license key. To claim and register a license key,click here. Refer to thehelp topic
+for more information.
 
 Created with a trial version of Syncfusion PDF library.
 

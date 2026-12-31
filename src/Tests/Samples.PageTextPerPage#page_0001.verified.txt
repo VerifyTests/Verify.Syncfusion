@@ -8,20 +8,23 @@
  And more text. And more text. 
  And more text. And more text. And more text. And more text. And more 
  text. And more text. And more text. Even more. Continued on page 2 ...
-Created with a trial version of Syncfusion PDF library or
-registered the wrong key in your application. Click
+No valid Syncfusion® license key has been registered for this
 
-here
+application. To remove this license validation message
 
-to
+permanently, register a valid Syncfusion® license key. To
 
-obtain
+claim and register a license key,
 
-the
+click here
 
-valid
+. Refer to the
 
-key.
+help
+
+topic
+
+for more information.
 
 Created with a trial version of Syncfusion PDF library.
 

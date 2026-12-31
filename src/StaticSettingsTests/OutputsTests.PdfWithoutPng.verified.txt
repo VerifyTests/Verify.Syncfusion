@@ -24,20 +24,23 @@
  And more text. And more text. 
  And more text. And more text. And more text. And more text. And more 
  text. And more text. And more text. Even more. Continued on page 2 ...
-Created with a trial version of Syncfusion PDF library or
-registered the wrong key in your application. Click
+No valid Syncfusion® license key has been registered for this
 
-here
+application. To remove this license validation message
 
-to
+permanently, register a valid Syncfusion® license key. To
 
-obtain
+claim and register a license key,
 
-the
+click here
 
-valid
+. Refer to the
 
-key.
+help
+
+topic
+
+for more information.
 
 Created with a trial version of Syncfusion PDF library.
 
@@ -52,21 +55,25 @@ Created with a trial version of Syncfusion PDF library.
  text. Oh, how boring typing this stuff. But not as boring as watching 
  paint dry. And more text. And more text. And more text. And more text. 
  Boring.  More, a little more text. The end, and just as well. 
-Created with a trial version of Syncfusion PDF
-library or registered the wrong key in your
-application. Click
+No valid Syncfusion® license key has been
 
-here
+registered for this application. To remove this
 
-to
+license validation message permanently, register a
 
-obtain
+valid Syncfusion® license key. To claim and
 
-the
+register a license key,
 
-valid
+click here
 
-key.
+. Refer to the
+
+help
+
+topic
+
+for more information.
 
 Created with a trial version of Syncfusion PDF library.
 
